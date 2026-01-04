@@ -1,0 +1,8 @@
+{
+  "domain": "pet",
+  "name": "Pet",
+  "version": "0.1.0",
+  "config_flow": true,
+  "documentation": "",
+  "codeowners": ["@Ju42"]
+}
